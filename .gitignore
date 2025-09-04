@@ -1,0 +1,11 @@
+# Build files
+build/
+Build/
+*.VC.db
+
+# Visual Studio Code user settings
+.vscode/
+
+# Operating System files
+.DS_Store
+Thumbs.db
