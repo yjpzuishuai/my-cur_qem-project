@@ -1,0 +1,6 @@
+[submodule "lib/eigen"]
+	path = lib/eigen
+	url = https://gitlab.com/libeigen/eigen.git
+[submodule "lib/libigl"]
+	path = lib/libigl
+	url = https://github.com/yjpzuishuai/libigl.git
